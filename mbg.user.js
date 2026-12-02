@@ -1,13 +1,12 @@
 // ==UserScript==
-// @name         Trainer SPPGame by otoongod
-// @namespace    http://tampermonkey.net/
+// @name         BOT SPPGame @otoonginhere
+// @namespace    sppgame-trainer
 // @version      1.0
-// @description  trainer games web based
-// @author       OTOONGOD
 // @match        https://dapursppgame.pages.dev/*
-// @run-at       document-start
+// @run-at       document-idle
 // @grant        none
-// @icon         https://cdn.discordapp.com/icons/1443312603584790683/1ea9b9804ffdf6e176fdef71ba773fee.png?size=80&quality=lossless
+// @author       OTOONGOD
+// ==/UserScript==
 // @downloadURL  https://github.com/otongidd/mbg/raw/main/mbg.user.js
 // @updateURL    https://github.com/otongidd/mbg/raw/main/mbg.user.js
 // @require https://github.com/otongidd/mbg/raw/refs/heads/main/mbg.js
