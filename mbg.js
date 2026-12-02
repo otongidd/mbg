@@ -1,13 +1,13 @@
 // ==UserScript==
-// @name         Trainer SPPGame by otoongod
-// @namespace    http://tampermonkey.net/
+// @name         BOT SPPGame  @otoonginhere
+// @namespace    sppgame-trainer
 // @version      1.0
-// @description  trainer games web based
-// @author       OTOONGOD
 // @match        https://dapursppgame.pages.dev/*
-// @icon         data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+// @run-at       document-idle
 // @grant        none
+// @author       OTOONGOD
 // ==/UserScript==
+
 (function() {
     'use strict';
 
