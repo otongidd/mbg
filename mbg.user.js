@@ -6,7 +6,6 @@
 // @run-at       document-idle
 // @grant        none
 // @author       OTOONGOD
-// ==/UserScript==
 // @downloadURL  https://github.com/otongidd/mbg/raw/main/mbg.user.js
 // @updateURL    https://github.com/otongidd/mbg/raw/main/mbg.user.js
 // @require https://github.com/otongidd/mbg/raw/refs/heads/main/mbg.js
